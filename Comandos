@@ -1,0 +1,24 @@
+🛠️ Comandos de Performance e Limpeza
+/lag
+O que faz: Monitora a saúde do servidor em tempo real. Ele mostra a quantidade exata de memória RAM em uso, a memória total alocada e a memória livre. Se a memória livre estiver abaixo de 500 MB, ele solta um aviso em vermelho sugerindo uma otimização.
+
+Quem pode usar: Todos os jogadores (útil para os players checarem se o atraso é na máquina deles ou no servidor).
+
+/otimizar
+O que faz: Executa uma limpeza profunda manual imediata. Ele faz uma varredura em todos os mundos (Overworld, Nether e The End), apaga todos os itens jogados no chão e força o Garbage Collector do Java a limpar o lixo da memória RAM na hora.
+
+Quem pode usar: Apenas administradores (requer OP ou a permissão gts.admin).
+
+/npcot [novo nome]
+O que faz: Altera instantaneamente o nome do "NPC" ou sistema que anuncia as limpezas automáticas no chat. Você pode usar códigos de cores normais do Minecraft (como &a, &b, &l, etc.).
+
+Exemplos: * /npcot &b&l[Faxineiro] -> O nome vira [Faxineiro] em azul claro e negrito.
+
+/npcot &c&l[GTS Robo] -> O nome vira [GTS Robo] em vermelho e negrito.
+
+Quem pode usar: Apenas administradores (requer OP ou a permissão gts.admin).
+
+⏰ Funcionamento Automático (Independente de comandos):
+A cada 10 minutos: O plugin inicia um cronômetro e avisa todo o servidor no chat: "[Nome do NPC] Itens largados no chao serão limpos em 30 segundos!".
+
+30 segundos depois: Ele apaga os itens e avisa quantos foram removidos da entidade de lixo.
